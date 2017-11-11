@@ -1,0 +1,3 @@
+Currently untitled game aimed to be released exclusively on Android.
+
+The idea of the game is that it is an infinite runner, using music files located within the users phone. The game will create a level based off of the selected song, and the player will get to dodge or ride the soundwave to the end.  The game will track their progress, and show their best % completed based off of the songs they have played.
